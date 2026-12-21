@@ -1,0 +1,6 @@
+{
+  "name": "Liebert Vision",
+  "description": "Diagnóstico visual com máscara de objetos, detecção de contexto e guia de alarme, causa e correção para toda a linha de nobreaks Liebert / Vertiv.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
